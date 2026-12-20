@@ -1,0 +1,11 @@
+# Data caches and temporary files
+__pycache__/
+.ipynb_checkpoints/
+.DS_Store
+*.pyc
+.env
+# Keep the required frozen test set in GitHub; do not ignore data/own_test/
+data/cache/
+# Large model weights may be stored via Git LFS or linked in README
+models/*.pt
+models/*.pth
