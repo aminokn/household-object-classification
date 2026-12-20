@@ -9,3 +9,4 @@ data/cache/
 # Large model weights may be stored via Git LFS or linked in README
 models/*.pt
 models/*.pth
+data/public_crops/
