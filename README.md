@@ -146,7 +146,7 @@ It prints the predicted class, the calibrated confidence, and whether the model 
  
 ### Trained weights
  
-WEIGHTS_LINK_HERE (Google Drive folder with `scratch_seed*.pt` and `resnet18_seed*.pt`)
+[WEIGHTS_LINK_HERE](https://drive.google.com/drive/folders/1lhRrDgby0gBe8a3a0ePI9i6LXRtqHr77?usp=drive_link) (Google Drive folder with `scratch_seed*.pt` and `resnet18_seed*.pt`)
  
 ## Repository map
  
