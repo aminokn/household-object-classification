@@ -134,7 +134,7 @@ python src/analyze.py
  
 ### Inference demo 
  
-[Open the demo in Colab](https://colab.research.google.com/github/aminokn/household-object-classification/blob/master/demo.ipynb)
+[Open the demo in Colab](https://colab.research.google.com/github/aminokn/household-object-classification/blob/master/notebooks/demo.ipynb)
  
 ### Trained weights
  
