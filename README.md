@@ -8,9 +8,7 @@ How much does an image classifier lose when it moves from public web images to r
  
 ## Hypothesis (written before any experiment)
  
-A fine-tuned pretrained model will reach a higher macro-F1 than a CNN trained from scratch. Both models will lose performance on the smartphone test set compared with the public validation set. Calibration and selective prediction may help to find uncertain examples.
- 
-The hypothesis is in the first commit of the notebook (`d1ddf90`, `notebooks/01_household_classification.ipynb`), before any model was trained.
+A fine-tuned pretrained model will achieve higher macro-F1 than a CNN trained from scratch on public-source validation data, but both models will lose performance on the student-collected smartphone test set. Calibration and selective prediction may help identify uncertain examples.
  
 ## Results in short
  
@@ -134,19 +132,13 @@ python src/analyze.py
  
 `src/analyze.py` reads only the saved files in `predictions/`, so every number in `reports/results.md` can be recomputed without the models.
  
-### Inference demo (one command)
+### Inference demo 
  
-Download the weights (link below) into `models/`, then run:
- 
-```bash
-python src/demo.py path/to/photo.jpg
-```
- 
-It prints the predicted class, the calibrated confidence, and whether the model answers or abstains.
+[Open the demo in Colab](https://colab.research.google.com/github/aminokn/household-object-classification/blob/master/demo.ipynb)
  
 ### Trained weights
  
-[WEIGHTS_LINK_HERE](https://drive.google.com/drive/folders/1lhRrDgby0gBe8a3a0ePI9i6LXRtqHr77?usp=drive_link) (Google Drive folder with `scratch_seed*.pt` and `resnet18_seed*.pt`)
+[Trained weights (Google Drive folder)](https://drive.google.com/drive/folders/1lhRrDgby0gBe8a3a0ePI9i6LXRtqHr77?usp=drive_link): `scratch_seed*.pt` and `resnet18_seed*.pt`
  
 ## Repository map
  
