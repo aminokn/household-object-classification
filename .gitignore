@@ -10,3 +10,8 @@ data/cache/
 models/*.pt
 models/*.pth
 data/public_crops/
+
+data/public_crops/
+models/
+.venv/
+results.zip

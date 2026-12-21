@@ -1,1 +1,8 @@
 run_id,model,seed,train_source,epochs,batch_size,learning_rate,best_epoch,val_macro_f1,test_macro_f1,notes
+resnet18_seed42,resnet18,42,OpenImagesV7 crops,1,64,0.0001,1,0.939,0.9409,"torch 2.14.1+cu130; tv 0.29.1+cu130; py 3.13.18; Tesla T4; img 224; smoke test, not reported"
+scratch_seed17,scratch,17,OpenImagesV7 crops,25,64,0.001,23,0.6489,0.542,torch 2.14.1+cu130; tv 0.29.1+cu130; py 3.13.18; Tesla T4; img 224; 
+resnet18_seed17,resnet18,17,OpenImagesV7 crops,8,64,0.0001,6,0.9712,0.9503,torch 2.14.1+cu130; tv 0.29.1+cu130; py 3.13.18; Tesla T4; img 224; 
+scratch_seed42,scratch,42,OpenImagesV7 crops,25,64,0.001,25,0.6433,0.5538,torch 2.14.1+cu130; tv 0.29.1+cu130; py 3.13.18; Tesla T4; img 224; 
+resnet18_seed42,resnet18,42,OpenImagesV7 crops,8,64,0.0001,6,0.9702,0.9407,torch 2.14.1+cu130; tv 0.29.1+cu130; py 3.13.18; Tesla T4; img 224; 
+scratch_seed2026,scratch,2026,OpenImagesV7 crops,25,64,0.001,24,0.6337,0.5733,torch 2.14.1+cu130; tv 0.29.1+cu130; py 3.13.18; Tesla T4; img 224; 
+resnet18_seed2026,resnet18,2026,OpenImagesV7 crops,8,64,0.0001,5,0.9655,0.9502,torch 2.14.1+cu130; tv 0.29.1+cu130; py 3.13.18; Tesla T4; img 224; 

@@ -1,0 +1,16 @@
+path,model,true,pred,seeds_wrong,confidence,cause
+data/own_test/bottle/IMG_7478.jpg,resnet18,bottle,book,3/3,0.812,background
+data/own_test/remote/IMG_7528.jpg,resnet18,remote,book,3/3,0.808,background
+data/own_test/laptop/IMG_7651.jpg,resnet18,laptop,book,3/3,0.766,angle
+data/own_test/bottle/IMG_7473.jpg,resnet18,bottle,laptop,3/3,0.721,multi-object
+data/own_test/remote/IMG_7508.jpg,resnet18,remote,book,3/3,0.503,background
+data/own_test/cup/IMG_7576.jpg,resnet18,cup,laptop,3/3,0.412,look-alike / atypical object
+data/own_test/remote/IMG_7534.jpg,resnet18,remote,laptop,2/3,0.68,background
+data/own_test/bottle/IMG_7470.jpg,resnet18,bottle,book,2/3,0.641,multi-object
+data/own_test/book/IMG_7627.jpg,resnet18,book,laptop,2/3,0.494,angle
+data/own_test/bottle/IMG_7471.jpg,resnet18,bottle,cup,2/3,0.478,look-alike / atypical object
+data/own_test/bottle/IMG_7469.jpg,resnet18,bottle,cup,2/3,0.401,light / transparency
+data/own_test/cup/IMG_7557.jpg,resnet18,cup,bottle,1/3,0.544,look-alike / atypical object
+data/own_test/remote/IMG_7516.jpg,resnet18,remote,cup,1/3,0.433,angle
+data/own_test/cup/IMG_7558.jpg,resnet18,cup,laptop,1/3,0.411,look-alike / atypical object
+data/own_test/remote/IMG_7517.jpg,resnet18,remote,book,1/3,0.391,background
